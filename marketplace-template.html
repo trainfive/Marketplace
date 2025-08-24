@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marketplace Template</title>
+    <style>
+        .marketplace-item {
+            border: 1px solid #ddd;
+            padding: 16px;
+            margin: 16px;
+            width: 300px;
+            display: inline-block;
+            vertical-align: top;
+            box-shadow: 2px 2px 8px #eee;
+        }
+        .item-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .item-title {
+            font-size: 1.2em;
+            margin: 8px 0;
+        }
+        .item-price {
+            color: #28a745;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .item-description {
+            font-size: 0.95em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="marketplace-item">
+        <img class="item-image" src="IMAGE_URL" alt="Item Image">
+        <div class="item-title">Item Title</div>
+        <div class="item-price">$0.00</div>
+        <div class="item-description">
+            Item description goes here.
+        </div>
+    </div>
+    <!-- Repeat .marketplace-item for more items -->
+</body>
+</html>
